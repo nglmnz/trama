@@ -27,3 +27,6 @@
 @media(max-width:850px){.trama-languages{grid-column:auto}.trama-language-picker{max-width:100px}}
 @media(max-width:480px){.trama-language-picker{max-width:86px;padding:8px 2px;font-size:9px}}
 
+
+@media(max-width:1180px) and (min-width:851px){.top-inner{grid-template-columns:180px minmax(0,1fr) auto}.nav{justify-self:end}}
+@media(max-width:850px){.top-inner{grid-template-columns:minmax(0,1fr) auto auto}.nav{grid-column:1 / -1}.trama-languages{grid-column:3}.menu-toggle{grid-column:2}}
