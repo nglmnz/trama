@@ -1,0 +1,7 @@
+---
+title: "Atlas territorial · Página trasladada"
+description: "Enlace de continuidad a Atlas territorial"
+toc: false
+---
+
+<p class="kicker">TRAMA · CONTINUIDAD DE ENLACES</p><h1>Atlas territorial</h1><p>Este contenido ha sido reorganizado en TRAMA 2.0.</p><div class="actions"><a class="btn primary" href="atlas.html">Abrir nueva sección →</a></div>

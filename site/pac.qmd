@@ -1,0 +1,10 @@
+---
+title: "Pedro Aguirre Cerda · Atlas TRAMA"
+description: "Ficha territorial de Pedro Aguirre Cerda."
+toc: false
+---
+
+<p class="kicker">Chile · Comuna · FICHA TERRITORIAL</p><h1>Pedro Aguirre Cerda</h1><p class="status">Territorio potencial</p><p class="lead">Posible contraste de escala municipal, capacidades y gobernanza.</p>
+<h2>Pregunta de investigación</h2><p>¿Qué mecanismos de coordinación condicionan la innovación territorial?</p><h2>Antecedentes y nivel de evidencia</h2><p>Posibilidad de estudio; no representa un piloto contratado o ejecutado.</p><h2>Próximos pasos</h2><p>Evaluar viabilidad institucional y comparabilidad.</p>
+<div class="notice">Sin resultados empíricos normalizados publicados. Solo se incorporarán indicadores con fuente, fecha, unidad, cobertura y procedimiento de validación.</div>
+<a class="link" href="atlas.html">Volver al Atlas →</a>

@@ -1,0 +1,10 @@
+---
+title: "Viña del Mar · Atlas TRAMA"
+description: "Ficha territorial de Viña del Mar."
+toc: false
+---
+
+<p class="kicker">Chile · Comuna · FICHA TERRITORIAL</p><h1>Viña del Mar</h1><p class="status">Caso de aprendizaje</p><p class="lead">Interés por la relación entre organizaciones, trabajo, economía circular e infraestructura.</p>
+<h2>Pregunta de investigación</h2><p>¿Qué capacidades de organización e infraestructura sostienen iniciativas socioambientales locales?</p><h2>Antecedentes y nivel de evidencia</h2><p>Se conserva como línea exploratoria y antecedente de aprendizaje, no como diagnóstico validado.</p><h2>Próximos pasos</h2><p>Delimitar la pregunta, identificar actores y auditar datos disponibles.</p>
+<div class="notice">Sin resultados empíricos normalizados publicados. Solo se incorporarán indicadores con fuente, fecha, unidad, cobertura y procedimiento de validación.</div>
+<a class="link" href="atlas.html">Volver al Atlas →</a>

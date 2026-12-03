@@ -1,0 +1,8 @@
+---
+title: "Arquitectura sociotécnica"
+description: "Arquitectura digital antecedente y evolución hacia un Atlas territorial."
+toc: false
+---
+
+<p class="kicker">ANTECEDENTE TÉCNICO · EVOLUCIÓN</p><h1>Datos situados, no solo registros</h1><p class="lead">La arquitectura inicial se organizó en cinco capas; sus principios son un antecedente para el Atlas TRAMA.</p><div class="grid two"><article class="card"><h3>01 · Territorio</h3><p>Personas, prácticas, materiales, lugares y equipamiento.</p></article><article class="card"><h3>02 · Registro</h3><p>Captura de información con minimización de datos.</p></article><article class="card"><h3>03 · Modelo</h3><p>Actor, práctica, material, tiempo, relación y evidencia.</p></article><article class="card"><h3>04 · Visualización</h3><p>Mapas, series, redes y reportes sujetos a validación.</p></article><article class="card"><h3>05 · Gobernanza</h3><p>Acceso, usos, retención y devolución de información.</p></article></div>
+<h2>Del prototipo al Atlas</h2><p>Las fuentes y sus limitaciones, los protocolos de campo y las escalas espaciales determinarán las herramientas apropiadas. La infraestructura puede variar según el territorio.</p><a class="link" href="petcloud.html">Revisar PET CLOUD →</a>

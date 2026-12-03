@@ -1,0 +1,11 @@
+---
+title: "Colabora con TRAMA"
+description: "Contacto para proyectos, diagnósticos y colaboración científica."
+toc: false
+---
+
+<p class="kicker">INVESTIGACIÓN · PROYECTOS · INSTITUCIONES</p><h1>Construyamos capacidades en común</h1><p class="lead">Exploramos colaboración científica, diagnósticos territoriales y transferencia tecnológica con acuerdos específicos y alcances realistas.</p>
+<div class="grid"><article class="card"><h3>Proponer un territorio</h3><p>Para municipios, agencias, comunidades y organizaciones interesadas en un diagnóstico.</p></article><article class="card"><h3>Investigar en colaboración</h3><p>Para investigadores que aporten a campo, datos, teoría o métodos.</p></article><article class="card"><h3>Explorar transferencia</h3><p>Para instituciones y empresas con desafíos técnicos, ambientales u organizativos verificables.</p></article></div>
+<h2>Información para un primer contacto</h2><p>Territorio, institución, problema, actores implicados, datos disponibles, alcance esperado, recursos y contacto.</p>
+<div class="actions"><a class="btn primary" href="mailto:anmunozr@alumnos.uahurtado.cl?subject=Contacto%20TRAMA">Escribir a TRAMA →</a></div>
+<div class="notice">El correo de contacto corresponde al canal publicado anteriormente por TRAMA. Cada proyecto requiere acordar sus recursos, responsabilidades y condiciones.</div>

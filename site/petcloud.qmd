@@ -1,0 +1,10 @@
+---
+title: "PET CLOUD · Antecedente técnico"
+description: "Antecedente de trazabilidad de residuos en la trayectoria de TRAMA."
+toc: false
+---
+
+<p class="kicker">ANTECEDENTE · ARQUITECTURA SOCIOTÉCNICA</p><h1>De PET CLOUD a TRAMA</h1><p class="lead">El primer prototipo se orientó al registro de pesajes y materiales en procesos de reciclaje. La pregunta evolucionó hacia las prácticas y relaciones que hacen posible su valorización.</p>
+<h2>Arquitectura explorada</h2><p>PWA de registro, datos de actividad, ubicación cuando corresponde, sincronización y backend Firebase/Firestore en evolución. Una política de no modificación en el backend no equivale a garantía criptográfica de inmutabilidad.</p>
+<div class="grid two"><article class="card"><h3>Observar</h3><p>Comprender la actividad material y social antes del diseño.</p></article><article class="card"><h3>Registrar</h3><p>Vincular actor, práctica, material, lugar, tiempo y evidencia.</p></article><article class="card"><h3>Visualizar</h3><p>Producir información territorial para decisiones.</p></article><article class="card"><h3>Devolver</h3><p>Definir permisos, usos legítimos y retorno de los datos.</p></article></div>
+<div class="notice">Las redes y cantidades incorporadas manualmente en antiguos scripts son exploratorias; no son resultados empíricos verificados.</div><p><a href="https://github.com/nglmnz/trama">Ver archivos del proyecto →</a></p>

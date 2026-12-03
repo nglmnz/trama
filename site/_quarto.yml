@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: _site
+website:
+  title: "TRAMA"
+  site-url: "https://nglmnz.github.io/trama/"
+  navbar:
+    title: "TRAMA"
+    left:
+      - text: "Inicio"
+        href: index.qmd
+      - text: "Qué hacemos"
+        href: que-hacemos.qmd
+      - text: "Metodología"
+        href: metodologia.qmd
+      - text: "Atlas"
+        href: atlas.qmd
+      - text: "Transferencia"
+        href: transferencia.qmd
+      - text: "Investigación"
+        href: investigacion.qmd
+      - text: "Red y equipo"
+        href: red.qmd
+      - text: "Colabora"
+        href: colabora.qmd
+format:
+  html:
+    theme: cosmo
+    css: assets/styles.css
+    lang: es

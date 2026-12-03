@@ -1,0 +1,10 @@
+---
+title: "Euskadi · Atlas TRAMA"
+description: "Ficha territorial de Euskadi."
+toc: false
+---
+
+<p class="kicker">España · Contexto regional · FICHA TERRITORIAL</p><h1>Euskadi</h1><p class="status">Comparación exploratoria</p><p class="lead">Contexto para estudiar sistemas de innovación, instituciones y transición socioecológica.</p>
+<h2>Pregunta de investigación</h2><p>¿Qué condiciones científicas e institucionales facilitan transferencia y apropiación de conocimientos?</p><h2>Antecedentes y nivel de evidencia</h2><p>Euskadi es contexto regional. Deben delimitarse unidades locales comparables para el análisis.</p><h2>Próximos pasos</h2><p>Identificar fuentes, seleccionar ámbito de estudio y sectores pertinentes.</p>
+<div class="notice">Sin resultados empíricos normalizados publicados. Solo se incorporarán indicadores con fuente, fecha, unidad, cobertura y procedimiento de validación.</div>
+<a class="link" href="atlas.html">Volver al Atlas →</a>

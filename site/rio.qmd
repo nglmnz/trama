@@ -1,0 +1,10 @@
+---
+title: "Río de Janeiro · Atlas TRAMA"
+description: "Ficha territorial de Río de Janeiro."
+toc: false
+---
+
+<p class="kicker">Brasil · Unidad pendiente de delimitar · FICHA TERRITORIAL</p><h1>Río de Janeiro</h1><p class="status">Ámbito exploratorio</p><p class="lead">Interés comparativo en materialidad, organización productiva y desigualdad socioambiental.</p>
+<h2>Pregunta de investigación</h2><p>¿Cómo se relacionan los flujos materiales, el trabajo y la innovación socioambiental?</p><h2>Antecedentes y nivel de evidencia</h2><p>No hay ámbito espacial delimitado ni resultados empíricos de este Atlas.</p><h2>Próximos pasos</h2><p>Delimitar caso, fuentes y posibilidades de colaboración local.</p>
+<div class="notice">Sin resultados empíricos normalizados publicados. Solo se incorporarán indicadores con fuente, fecha, unidad, cobertura y procedimiento de validación.</div>
+<a class="link" href="atlas.html">Volver al Atlas →</a>

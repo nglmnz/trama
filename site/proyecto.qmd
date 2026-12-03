@@ -1,0 +1,7 @@
+---
+title: "Qué hacemos · Página trasladada"
+description: "Enlace de continuidad a Qué hacemos"
+toc: false
+---
+
+<p class="kicker">TRAMA · CONTINUIDAD DE ENLACES</p><h1>Qué hacemos</h1><p>Este contenido ha sido reorganizado en TRAMA 2.0.</p><div class="actions"><a class="btn primary" href="que-hacemos.html">Abrir nueva sección →</a></div>

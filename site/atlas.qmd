@@ -1,0 +1,11 @@
+---
+title: "Atlas territorial"
+description: "Fichas territoriales y comparabilidad del Atlas TRAMA."
+toc: false
+---
+
+<p class="kicker">ATLAS TRAMA · TERRITORIOS DE INTERÉS</p><h1>Un método común.<br>Territorios diferentes.</h1><p class="lead">La comparación internacional requiere preservar especificidades locales, hacer explícita la escala de cada caso y distinguir interés, articulación institucional, investigación e intervención.</p>
+<div class="grid two"><article class="card"><span class="status">Caso prioritario · Estado por confirmar</span><h3>Puente Alto · Chile</h3><p>Propuesta de articulación municipal y trazabilidad sociomaterial del reciclaje.</p><a href="puente-alto.html">Abrir ficha →</a></article><article class="card"><span class="status">Caso de aprendizaje</span><h3>Viña del Mar · Chile</h3><p>Interés por la relación entre organizaciones, trabajo, economía circular e infraestructura.</p><a href="vina.html">Abrir ficha →</a></article><article class="card"><span class="status">Territorio potencial</span><h3>Pedro Aguirre Cerda · Chile</h3><p>Posible contraste de escala municipal, capacidades y gobernanza.</p><a href="pac.html">Abrir ficha →</a></article><article class="card"><span class="status">Comparación exploratoria</span><h3>Euskadi · España</h3><p>Contexto para estudiar sistemas de innovación, instituciones y transición socioecológica.</p><a href="euskadi.html">Abrir ficha →</a></article><article class="card"><span class="status">Ámbito exploratorio</span><h3>Río de Janeiro · Brasil</h3><p>Interés comparativo en materialidad, organización productiva y desigualdad socioambiental.</p><a href="rio.html">Abrir ficha →</a></article></div>
+<h2>Cómo leer una ficha</h2><p>Cada ficha deberá indicar unidad territorial, pregunta, estado, periodo, fuentes, evidencia, indicadores disponibles, limitaciones y resultados.</p>
+<div class="notice">Estos lugares no constituyen una red de oficinas ni cinco proyectos contratados. El Atlas todavía no publica diagnósticos científicos validados.</div>
+<h2>Comparar sin borrar las diferencias</h2><p>No se publicará un ranking único de innovación. Los indicadores solo podrán compararse cuando existan equivalencias de definición, periodo, unidad geográfica y cobertura.</p>

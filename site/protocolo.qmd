@@ -1,0 +1,7 @@
+---
+title: "Metodología científica · Página trasladada"
+description: "Enlace de continuidad a Metodología científica"
+toc: false
+---
+
+<p class="kicker">TRAMA · CONTINUIDAD DE ENLACES</p><h1>Metodología científica</h1><p>Este contenido ha sido reorganizado en TRAMA 2.0.</p><div class="actions"><a class="btn primary" href="metodologia.html">Abrir nueva sección →</a></div>

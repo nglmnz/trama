@@ -1,0 +1,11 @@
+---
+title: "Investigación"
+description: "Fundamentos conceptuales, trazabilidad y publicaciones de TRAMA."
+toc: false
+---
+
+<p class="kicker">FUNDAMENTO · EVIDENCIA · REPRODUCIBILIDAD</p><h1>Investigación que vuelve al territorio</h1><p class="lead">TRAMA integra sociología económica y territorial, estudios sociales de ciencia y tecnología, sistemas de innovación, análisis espacial y de redes y flujos materiales.</p>
+<h2>Continuidades conceptuales</h2><p>Pierre Bourdieu contribuye a investigar posiciones sociales, prácticas y capitales; Gilbert Simondon permite problematizar la individuación técnica y su medio asociado. Estas perspectivas dialogan con enfoques institucionales y ambientales contemporáneos.</p>
+<div class="notice">¿Cómo pueden circular conocimientos y tecnologías entre territorios sin reproducir dependencias ni borrar conocimientos locales?</div>
+<h2>Trazabilidad científica</h2><p>Cada producto deberá documentar pregunta, diseño, fuentes, procesamiento, incertidumbre, responsables y disponibilidad de material reproducible. Los scripts de investigación anteriores incluyen valores de demostración que no se publicarán como resultados validados.</p>
+<h2>Publicaciones</h2><p>Esta sección incorporará publicaciones científicas de TRAMA una vez verificadas sus autorías, estado editorial y permisos.</p><p><a href="https://github.com/nglmnz/trama">Consultar repositorio de investigación →</a></p>

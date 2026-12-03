@@ -1,0 +1,11 @@
+---
+title: "Qué hacemos"
+description: "Líneas de investigación y servicios en desarrollo de TRAMA."
+toc: false
+---
+
+<p class="kicker">PROPUESTA DE TRABAJO</p><h1>Inteligencia territorial para transformar capacidades</h1><p class="lead">Conectamos investigación científica, análisis territorial, cooperación institucional y diseño de intervenciones. Un diagnóstico no presupone que todo problema requiera un software.</p>
+<div class="grid two"><article class="card"><h3>Diagnóstico territorial</h3><p>Estructuras productivas, condiciones ambientales, desigualdades, infraestructuras y capacidades de ciencia y tecnología.</p></article><article class="card"><h3>Mapeo de ecosistemas</h3><p>Actores, relaciones, circulación de conocimientos, materiales y brechas de coordinación.</p></article><article class="card"><h3>Oportunidades de innovación</h3><p>Alternativas técnicas, organizativas o de política pública con criterios de pertinencia y factibilidad.</p></article><article class="card"><h3>Diseño y evaluación</h3><p>Codiseño de pilotos, seguimiento de adopción y análisis de resultados y limitaciones.</p></article></div>
+<h2>Cuatro productos posibles</h2><ol><li><b>Perfil territorial:</b> línea base, fuentes y cartografía descriptiva.</li><li><b>Mapa sociotécnico:</b> actores, relaciones, infraestructuras y brechas.</li><li><b>Cartera de oportunidades:</b> alternativas priorizadas y condiciones de implementación.</li><li><b>Evaluación:</b> utilización, efectos, límites y aprendizajes.</li></ol>
+<h2>¿Con quiénes podríamos trabajar?</h2><p>Administraciones, organizaciones de trabajadores, cooperativas, universidades, centros tecnológicos, empresas, agencias de desarrollo y comunidades.</p>
+<div class="notice">La oferta se encuentra en desarrollo. Estos productos no equivalen a contratos ejecutados ni impactos ya demostrados.</div><a class="link" href="colabora.html">Colaborar con TRAMA →</a>

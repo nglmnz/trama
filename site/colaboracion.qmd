@@ -1,0 +1,7 @@
+---
+title: "Colabora con TRAMA · Página trasladada"
+description: "Enlace de continuidad a Colabora con TRAMA"
+toc: false
+---
+
+<p class="kicker">TRAMA · CONTINUIDAD DE ENLACES</p><h1>Colabora con TRAMA</h1><p>Este contenido ha sido reorganizado en TRAMA 2.0.</p><div class="actions"><a class="btn primary" href="colabora.html">Abrir nueva sección →</a></div>

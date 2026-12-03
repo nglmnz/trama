@@ -1,0 +1,10 @@
+---
+title: "Puente Alto · Atlas TRAMA"
+description: "Ficha territorial de Puente Alto."
+toc: false
+---
+
+<p class="kicker">Chile · Comuna · FICHA TERRITORIAL</p><h1>Puente Alto</h1><p class="status">Caso prioritario · Estado por confirmar</p><p class="lead">Propuesta de articulación municipal y trazabilidad sociomaterial del reciclaje.</p>
+<h2>Pregunta de investigación</h2><p>¿Cómo se articulan actores, infraestructuras y conocimientos en la valorización municipal de residuos?</p><h2>Antecedentes y nivel de evidencia</h2><p>Se documentó una propuesta de mesa interdisciplinaria con referencia a SECPLA, DIMAO, Puente Mujer y Fomento Productivo. Una reunión anunciada para septiembre de 2026 no demuestra que se haya realizado.</p><h2>Próximos pasos</h2><p>Delimitar el caso, auditar fuentes, realizar catastro, diseñar entrevistas y observar prácticas.</p>
+<div class="notice">Sin resultados empíricos normalizados publicados. Solo se incorporarán indicadores con fuente, fecha, unidad, cobertura y procedimiento de validación.</div>
+<a class="link" href="atlas.html">Volver al Atlas →</a>
