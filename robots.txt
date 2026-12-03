@@ -1,1 +1,3 @@
+User-agent: *
+Allow: /
 Sitemap: https://nglmnz.github.io/trama/sitemap.xml

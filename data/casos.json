@@ -1,0 +1,46 @@
+{
+  "dataset": "atlas-trama-v0.1",
+  "note": "Fichas editoriales sin indicadores empíricos validados",
+  "territories": [
+    {
+      "id": "puente-alto",
+      "name": "Puente Alto",
+      "country": "Chile",
+      "scale": "Comuna",
+      "status": "Caso prioritario · Estado por confirmar",
+      "indicators_published": false
+    },
+    {
+      "id": "vina",
+      "name": "Viña del Mar",
+      "country": "Chile",
+      "scale": "Comuna",
+      "status": "Caso de aprendizaje",
+      "indicators_published": false
+    },
+    {
+      "id": "pac",
+      "name": "Pedro Aguirre Cerda",
+      "country": "Chile",
+      "scale": "Comuna",
+      "status": "Territorio potencial",
+      "indicators_published": false
+    },
+    {
+      "id": "euskadi",
+      "name": "Euskadi",
+      "country": "España",
+      "scale": "Contexto regional",
+      "status": "Comparación exploratoria",
+      "indicators_published": false
+    },
+    {
+      "id": "rio",
+      "name": "Río de Janeiro",
+      "country": "Brasil",
+      "scale": "Unidad pendiente de delimitar",
+      "status": "Ámbito exploratorio",
+      "indicators_published": false
+    }
+  ]
+}
