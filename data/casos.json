@@ -1,46 +1,41 @@
 {
-  "dataset": "atlas-trama-v0.1",
-  "note": "Fichas editoriales sin indicadores empíricos validados",
+  "version": "1.0",
+  "note": "Exploratory editorial profiles, not observed measurements",
   "territories": [
     {
-      "id": "puente-alto",
+      "slug": "puente-alto",
       "name": "Puente Alto",
       "country": "Chile",
-      "scale": "Comuna",
-      "status": "Caso prioritario · Estado por confirmar",
-      "indicators_published": false
+      "status": "Articulación por confirmar",
+      "indicators_validated": false
     },
     {
-      "id": "vina",
+      "slug": "vina",
       "name": "Viña del Mar",
       "country": "Chile",
-      "scale": "Comuna",
-      "status": "Caso de aprendizaje",
-      "indicators_published": false
+      "status": "Línea de aprendizaje",
+      "indicators_validated": false
     },
     {
-      "id": "pac",
+      "slug": "pac",
       "name": "Pedro Aguirre Cerda",
       "country": "Chile",
-      "scale": "Comuna",
-      "status": "Territorio potencial",
-      "indicators_published": false
+      "status": "Posible contraste",
+      "indicators_validated": false
     },
     {
-      "id": "euskadi",
+      "slug": "euskadi",
       "name": "Euskadi",
       "country": "España",
-      "scale": "Contexto regional",
-      "status": "Comparación exploratoria",
-      "indicators_published": false
+      "status": "Contexto comparativo",
+      "indicators_validated": false
     },
     {
-      "id": "rio",
+      "slug": "rio",
       "name": "Río de Janeiro",
       "country": "Brasil",
-      "scale": "Unidad pendiente de delimitar",
-      "status": "Ámbito exploratorio",
-      "indicators_published": false
+      "status": "Referente exploratorio",
+      "indicators_validated": false
     }
   ]
 }
