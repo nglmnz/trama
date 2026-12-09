@@ -137,3 +137,28 @@
   createSelector();
   applyTranslation();
 })();
+
+/* TRAMA / public explanatory interactions, December 2026 */
+(() => {
+ const footer=document.querySelector('.footer-bottom');
+ if(footer&&!footer.querySelector('.trama-rights')){
+   const rights=document.createElement('span');rights.className='trama-rights';
+   rights.innerHTML='© 2026 TRAMA. Todos los derechos reservados. <a href="licencia.html">Licencia de contenidos</a>';
+   footer.appendChild(rights);
+ }
+ const rings=[
+ 'Las reglas, obligaciones y categorías de mercado se definen en un marco institucional que atraviesa las localidades.',
+ 'Las infraestructuras de disposición y valorización conectan municipios y actores de la Región Metropolitana.',
+ 'Puente Alto integra la Provincia Cordillera junto a Pirque y San José de Maipo; esta escala no equivale por sí misma a un circuito único de materiales.',
+ 'En la comuna se observan prácticas, recorridos, organizaciones y fuentes municipales; su articulación debe investigarse.'
+ ];
+ document.querySelectorAll('[data-trama-ring]').forEach(button=>button.addEventListener('click',()=>{
+   document.querySelectorAll('[data-trama-ring]').forEach(b=>{b.classList.toggle('active',b===button);b.setAttribute('aria-pressed',String(b===button));});
+   const target=document.getElementById('trama-ring-text');if(target)target.textContent=rings[Number(button.dataset.tramaRing)]||rings[0];
+ }));
+ const stages=[['MATERIAL','Cantidad, composición y destino: lo que habitualmente aparece en los totales agregados.'],['PRÁCTICA','El trabajo, los saberes y los tiempos necesarios para recuperar y clasificar materiales.'],['RELACIÓN','Cooperación, dependencia y coordinación entre personas, organizaciones e instituciones.'],['DECISIÓN','Información contextualizada que puede respaldar decisiones con gobernanza y devolución territorial.']];
+ document.querySelectorAll('[data-trama-view]').forEach(button=>button.addEventListener('click',()=>{
+   document.querySelectorAll('[data-trama-view]').forEach(b=>{b.classList.toggle('active',b===button);b.setAttribute('aria-pressed',String(b===button));});
+   const t=document.getElementById('trama-view-text'),n=Number(button.dataset.tramaView);if(t&&stages[n]){t.replaceChildren();let label=document.createElement('b');label.textContent='0'+(n+1)+' / '+stages[n][0];let p=document.createElement('p');p.textContent=stages[n][1];t.append(label,p);}
+ }));
+})();
